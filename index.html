@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Velha </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="tela-inicial" class="tela ativa" >
+        <h1> Jogo da Velha </h1>
+        <div class="form-grupo">
+            <label for="Player1-input">Nome do Jogador 1 (x)</label>
+            <input type="text" id="Player1-input" placeholder="Jogador 1">
+        </div>
+        <div class="form-grupo">
+            <label for="Player2-input">Nome do Jogador 2 (O)</label>
+            <input type="text" id="Player2-input" placeholder="Jogador 2">
+
+        </div>
+        <div >
+            <button id="start-button"> Iniciar Jogo </button>
+        </div>
+    </div>
+    <div id="tela-jogo" class="tela">
+        <div id="placar">
+            <div class="placar-jogador">
+                <span id="p1-name">jogador 1</span>
+                <span id="p1-score">0</span>
+            </div>
+            <div class="placar-empates">
+                <span>empates</span>
+                <span id="empates-score">0</span>
+            </div>
+            
+            <div class="placar-jogador">
+                <span id="p2-name">jogador 2</span>
+                <span id="p2-score">0</span>
+            </div>
+        </div>
+        <h2 id="status-rodada">é a vez do x </h2>
+        <div id="tabuleiro">
+            <div class="celula" data-index="0"></div>
+            <div class="celula" data-index="1"></div>
+            <div class="celula" data-index="2"></div>
+            <div class="celula" data-index="3"></div>
+            <div class="celula" data-index="4"></div>
+            <div class="celula" data-index="5"></div>
+            <div class="celula" data-index="6"></div>
+            <div class="celula" data-index="7"></div>
+            <div class="celula" data-index="8"></div>
+        </div>
+        <div class="botes-controle">
+            <button id="nova-rodada-btn">Nova Rodada</button>
+            <button id="reiniciar-partida-btn">Reiniciar Partida</button>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

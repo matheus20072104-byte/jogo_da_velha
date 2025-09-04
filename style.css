@@ -1,0 +1,130 @@
+body{
+    background: linear-gradient(135deg, #1900ff, #a807ff);
+    font-family: Arial, sans-serif;
+    margin: 0;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+.tela{
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    background-color: #080606;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 450px;
+}
+.tela.ativa{
+    display: flex;
+}
+h1{
+    margin-bottom: 30px;
+    color: #1e3a8a;
+}
+h2{
+    margin-bottom: 20px;
+    color: #1e40af;
+    font-size: 1.2rem;
+}
+#tela-inicial .form-grupo{
+    width: 100%;
+    margin-bottom: 20px;
+    
+}
+#tela-inicial label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+#tela-inicial input{
+    width: calc(100% - 20px); 
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+button{
+    padding: 12px 25px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+button:hover{
+    background-color: #0056b3;
+    color: #fff;
+}
+#placar{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.placar-jogador, .placar-empates{
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: #ffffff;
+    min-width: 100px;
+}
+.placar-jogador span, .placar-empates span{
+    display: block;
+}
+.placar-jogador span:first-child, .placar-empates span:first-child{
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #555;
+}
+.placar-jogador span:last-child, .placar-empates span:last-child{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-top: 5px;
+}
+#tabuleiro{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+    max-width: 300px;
+    margin: 20px auto;
+}
+.celula{
+    width: 100%;
+    aspect-ratio: 1/1;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    background-color: #e0e7ff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.celula:hover{
+    background-color: #c7d2fe;
+}
+.celula.x{
+    color: #f00b0b;
+}
+.celula.o{
+    color: #106ecd;
+}
+.botoes-controle{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 20px;
+}
+#reiniciar-partida-btn{
+    background-color: #fefcfc;
+}
+#reiniciar-partida-btn:hover{
+    background-color: #1e3a8a;
+}
